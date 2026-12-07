@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test --config=playwright.config/playwright.config.ts"
+    "test": "playwright test --config=playwright.config/playwright.config.ts",
+    "test:hyperexecute": ".\\hyperexecute.exe --config hyperexecute.yaml"
   },
   "keywords": [],
   "author": "",

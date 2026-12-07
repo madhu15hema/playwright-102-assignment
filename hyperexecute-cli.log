@@ -1,0 +1,134 @@
+{"level":"error","time":"2026-12-06T23:16:25.582+0530","caller":"globalconfigvalidator/setup.go:54","msg":"2026-12-06T23:16:25+05:30    error    \u001b[91mERR::NO::USER\u001b[0m     Unable to find LT username.    Unable to parse LT username. Use --user cli flag or LT_USERNAME environment variable"}
+{"level":"error","time":"2026-12-06T23:16:25.583+0530","caller":"cmd/bin.go:120","msg":"2026-12-06T23:16:25+05:30    error    \u001b[91mERR::NO::USER\u001b[0m     Unable to find LT username."}
+{"level":"debug","time":"2026-12-06T23:17:33.074+0530","caller":"cmd/bin.go:138","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-12-06T23:17:33.119+0530","caller":"cmd/bin.go:139","msg":"Current binary version: 0.2.373, Environment: prod"}
+{"level":"error","time":"2026-12-06T23:17:34.233+0530","caller":"cmd/bin.go:145","msg":"2026-12-06T23:17:29+05:30    error    \u001b[91mERR::UP::VER\u001b[0m     Unable to fetch latest version from upstream  \u001b[91mERR::HTTP::RESP\u001b[0m     non-20x status code 401    Invalid user/key credentials"}
+{"level":"warn","time":"2026-12-06T23:21:04.734+0530","caller":"globalconfigvalidator/setup.go:45","msg":"Found user credentials in env and cli flag both, credentials in env will be ignored"}
+{"level":"warn","time":"2026-12-06T23:21:04.734+0530","caller":"globalconfigvalidator/setup.go:50","msg":"Found key credentials in env and cli flag both, credentials in env will be ignored"}
+{"level":"debug","time":"2026-12-06T23:21:05.900+0530","caller":"cmd/bin.go:138","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-12-06T23:21:05.900+0530","caller":"cmd/bin.go:139","msg":"Current binary version: 0.2.373, Environment: prod"}
+{"level":"debug","time":"2026-12-06T23:21:06.918+0530","caller":"cmd/bin.go:148","msg":"Upstream version details: {Name:cli Min:0.2.365 Max:0.2.373} "}
+{"level":"info","time":"2026-12-06T23:21:06.918+0530","caller":"cmd/bin.go:196","msg":"Generating TraceID for tracking request: 01M967P5GBKXZJQ62K74QE0S5S \n"}
+{"level":"warn","time":"2026-12-06T23:21:06.919+0530","caller":"globalconfigvalidator/setup.go:45","msg":"Found user credentials in env and cli flag both, credentials in env will be ignored"}
+{"level":"warn","time":"2026-12-06T23:21:06.920+0530","caller":"globalconfigvalidator/setup.go:50","msg":"Found key credentials in env and cli flag both, credentials in env will be ignored"}
+{"level":"debug","time":"2026-12-06T23:21:10.621+0530","caller":"core/lifecycle.go:130","msg":"Setting environment"}
+{"level":"debug","time":"2026-12-06T23:21:10.621+0530","caller":"core/lifecycle.go:133","msg":"Parsing config"}
+{"level":"debug","time":"2026-12-06T23:21:10.621+0530","caller":"yamlconfigmanager/setup.go:750","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperexecute.yaml"}
+{"level":"error","time":"2026-12-06T23:21:10.621+0530","caller":"core/lifecycle.go:138","msg":"2026-12-06T23:21:04+05:30    error    \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:21:10.623+0530","caller":"core/lifecycle.go:82","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-12-06T23:21:10.623+0530","caller":"core/lifecycle.go:83","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-12-06T23:21:10.623+0530","caller":"core/lifecycle.go:86","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-12-06T23:21:10.623+0530","caller":"cmd/bin.go:348","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-12-06T23:21:10.623+0530","caller":"cmd/bin.go:387","msg":"Exiting application due to error \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:30:29.950+0530","caller":"cmd/bin.go:138","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-12-06T23:30:29.952+0530","caller":"cmd/bin.go:139","msg":"Current binary version: 0.2.373, Environment: prod"}
+{"level":"debug","time":"2026-12-06T23:30:30.944+0530","caller":"cmd/bin.go:148","msg":"Upstream version details: {Name:cli Min:0.2.365 Max:0.2.373} "}
+{"level":"info","time":"2026-12-06T23:30:30.948+0530","caller":"cmd/bin.go:196","msg":"Generating TraceID for tracking request: 01M9687C91M8RMQQNAGQ1DB0WR \n"}
+{"level":"debug","time":"2026-12-06T23:30:34.819+0530","caller":"core/lifecycle.go:130","msg":"Setting environment"}
+{"level":"debug","time":"2026-12-06T23:30:34.822+0530","caller":"core/lifecycle.go:133","msg":"Parsing config"}
+{"level":"debug","time":"2026-12-06T23:30:34.822+0530","caller":"yamlconfigmanager/setup.go:750","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperexecute.yaml"}
+{"level":"error","time":"2026-12-06T23:30:34.824+0530","caller":"core/lifecycle.go:138","msg":"2026-12-06T23:30:28+05:30    error    \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:30:34.825+0530","caller":"core/lifecycle.go:82","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-12-06T23:30:34.825+0530","caller":"core/lifecycle.go:83","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-12-06T23:30:34.826+0530","caller":"core/lifecycle.go:86","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-12-06T23:30:34.826+0530","caller":"cmd/bin.go:348","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-12-06T23:30:34.826+0530","caller":"cmd/bin.go:387","msg":"Exiting application due to error \u001b[91mERR::NO::HTY\u001b[0m     Unable to find hyperexecute config file.    No file found at location hyperexecute.yaml"}
+{"level":"error","time":"2026-12-06T23:36:23.212+0530","caller":"globalconfigvalidator/setup.go:54","msg":"2026-12-06T23:36:23+05:30    error    ERR::NO::USER     Unable to find LT username.    Unable to parse LT username. Use --user cli flag or LT_USERNAME environment variable"}
+{"level":"error","time":"2026-12-06T23:36:23.213+0530","caller":"cmd/bin.go:120","msg":"2026-12-06T23:36:23+05:30    error    ERR::NO::USER     Unable to find LT username."}
+{"level":"debug","time":"2026-12-06T23:39:02.139+0530","caller":"cmd/bin.go:138","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-12-06T23:39:02.141+0530","caller":"cmd/bin.go:139","msg":"Current binary version: 0.2.373, Environment: prod"}
+{"level":"debug","time":"2026-12-06T23:39:03.059+0530","caller":"cmd/bin.go:148","msg":"Upstream version details: {Name:cli Min:0.2.365 Max:0.2.373} "}
+{"level":"info","time":"2026-12-06T23:39:03.060+0530","caller":"cmd/bin.go:196","msg":"Generating TraceID for tracking request: 01M968Q04C0V9YQ5HAXSQX8HQ8 \n"}
+{"level":"debug","time":"2026-12-06T23:39:06.767+0530","caller":"core/lifecycle.go:130","msg":"Setting environment"}
+{"level":"debug","time":"2026-12-06T23:39:06.773+0530","caller":"core/lifecycle.go:133","msg":"Parsing config"}
+{"level":"debug","time":"2026-12-06T23:39:06.773+0530","caller":"yamlconfigmanager/setup.go:750","msg":"Custom location for .hyperexecute.yaml specified. Using: hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:06.774+0530","caller":"yamlconfigmanager/setup.go:119","msg":"using hyperexecute config from : hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:06.777+0530","caller":"yamlconfigmanager/setup.go:2425","msg":"Autodetecting test type in files of path : C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102"}
+{"level":"debug","time":"2026-12-06T23:39:06.777+0530","caller":"yamlconfigmanager/setup.go:2467","msg":"File in which test type is detected - C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102/package.json"}
+{"level":"debug","time":"2026-12-06T23:39:06.777+0530","caller":"yamlconfigmanager/setup.go:2468","msg":"Pre command in which test type is detected - npx playwright install chromium"}
+{"level":"debug","time":"2026-12-06T23:39:06.777+0530","caller":"yamlconfigmanager/setup.go:530","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-12-06T23:39:06.778+0530","caller":"yamlconfigmanager/setup.go:1843","msg":"dynamic discovery redirect: flag off, keeping mode=dynamic"}
+{"level":"debug","time":"2026-12-06T23:39:06.778+0530","caller":"yamlconfigmanager/setup.go:574","msg":"Tunnel: false"}
+{"level":"info","time":"2026-12-06T23:39:06.778+0530","caller":"models/HypertestYamlConfig.go:1022","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-12-06T23:39:06.778+0530","caller":"models/HypertestYamlConfig.go:823","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.778+0530","caller":"models/HypertestYamlConfig.go:883","msg":"Runson:    \u001b[36mwin\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.778+0530","caller":"models/HypertestYamlConfig.go:891","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.779+0530","caller":"models/HypertestYamlConfig.go:955","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.779+0530","caller":"models/HypertestYamlConfig.go:969","msg":"Artefacts:"}
+{"level":"info","time":"2026-12-06T23:39:06.779+0530","caller":"models/HypertestYamlConfig.go:972","msg":"    playwright-report:    \u001b[36mplaywright-report/**\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.780+0530","caller":"models/HypertestYamlConfig.go:972","msg":"    playwright-test-results:    \u001b[36mtest-results/**\u001b[0m"}
+{"level":"info","time":"2026-12-06T23:39:06.780+0530","caller":"models/HypertestYamlConfig.go:1035","msg":""}
+{"level":"debug","time":"2026-12-06T23:39:06.780+0530","caller":"filevalidator/setup.go:50","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:06.780+0530","caller":"filevalidator/setup.go:54","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-12-06T23:39:11.699+0530","caller":"core/lifecycle.go:325","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 3.33 % of your limit. Free trial mins left - 290.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-12-06T23:39:11.699+0530","caller":"core/lifecycle.go:368","msg":"Job ID: f2278274-8db5-4cbf-98e1-ed0402cbfa8d"}
+{"level":"debug","time":"2026-12-06T23:39:11.699+0530","caller":"core/lifecycle.go:371","msg":"User - hemamalinimahadev1523, triggered job with ID f2278274-8db5-4cbf-98e1-ed0402cbfa8d from CLI"}
+{"level":"debug","time":"2026-12-06T23:39:11.699+0530","caller":"core/lifecycle.go:374","msg":"User has provided playwright as test type for the job with ID f2278274-8db5-4cbf-98e1-ed0402cbfa8d"}
+{"level":"debug","time":"2026-12-06T23:39:11.699+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-12-06T23:39:11.700+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-12-06T23:39:11.703+0530","caller":"archivemanager/setup.go:342","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-12-06T23:39:11.703+0530","caller":"archivemanager/setup.go:348","msg":"Creating archive of target directory: C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102"}
+{"level":"debug","time":"2026-12-06T23:39:11.716+0530","caller":"core/lifecycle.go:516","msg":"Zip file size: 8.10 kB"}
+{"level":"debug","time":"2026-12-06T23:39:11.716+0530","caller":"core/lifecycle.go:526","msg":"Archive location: C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\hyperexecute-code-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.zip\n"}
+{"level":"debug","time":"2026-12-06T23:39:11.717+0530","caller":"receptionmanager/setup.go:471","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-12-06T23:39:11.717+0530","caller":"receptionmanager/setup.go:500","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-12-06T23:39:11.717+0530","caller":"receptionmanager/setup.go:245","msg":"policy enforce: feature flag off, skipping enforcement"}
+{"level":"debug","time":"2026-12-06T23:39:11.719+0530","caller":"receptionmanager/setup.go:379","msg":"Uploading yaml : C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:11.719+0530","caller":"storage/azure.go:59","msg":"Payload size: 4.29 kB, source path C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:11.720+0530","caller":"utils/azcopy.go:133","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-12-06T23:39:11.968+0530","caller":"utils/azcopy.go:90","msg":"Downloading dependency to upload files"}
+{"level":"debug","time":"2026-12-06T23:39:13.198+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-12-06T23:39:13.522+0530","caller":"storage/azure.go:59","msg":"Payload size: 1.32 MB, source path C:\\Users\\mdmah\\AppData\\Local\\Temp\\hyperexecute-gitinfo-3415816328\\git.diff"}
+{"level":"info","time":"2026-12-06T23:39:35.497+0530","caller":"utils/azcopy.go:108","msg":"✔ Dependency binary downloaded successfully"}
+{"level":"debug","time":"2026-12-06T23:39:35.497+0530","caller":"utils/azcopy.go:184","msg":"returning from fallback"}
+{"level":"debug","time":"2026-12-06T23:39:41.700+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: f2278274-8db5-4cbf-98e1-ed0402cbfa8d. Fetching from APIs"}
+{"level":"debug","time":"2026-12-06T23:39:42.227+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0171\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.1\n, stderr: "}
+{"level":"info","time":"2026-12-06T23:39:42.227+0530","caller":"storage/azure.go:122","msg":"File: C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\.updatedhyperexecute.yaml upload completed in 30.5079665s"}
+{"level":"debug","time":"2026-12-06T23:39:42.227+0530","caller":"storage/azure.go:59","msg":"Payload size: 8.10 kB, source path C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\hyperexecute-code-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.zip"}
+{"level":"debug","time":"2026-12-06T23:39:46.273+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, \r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.3931\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.8827\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.0094\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.1667\n, stderr: "}
+{"level":"info","time":"2026-12-06T23:39:46.274+0530","caller":"storage/azure.go:122","msg":"File: C:\\Users\\mdmah\\AppData\\Local\\Temp\\hyperexecute-gitinfo-3415816328\\git.diff upload completed in 32.751304s"}
+{"level":"debug","time":"2026-12-06T23:39:47.053+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0324\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-12-06T23:39:47.053+0530","caller":"storage/azure.go:122","msg":"File: C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\hyperexecute-code-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.zip upload completed in 4.8264685s"}
+{"level":"debug","time":"2026-12-06T23:39:47.057+0530","caller":"core/lifecycle.go:568","msg":"Successfully deleted code archive: C:\\Users\\mdmah\\OneDrive\\Documents\\Playwright_102\\hyperexecute-code-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.zip\n"}
+{"level":"debug","time":"2026-12-06T23:39:47.064+0530","caller":"storage/azure.go:59","msg":"Payload size: 496 B, source path mask-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.yaml"}
+{"level":"debug","time":"2026-12-06T23:39:49.756+0530","caller":"storage/azure.go:83","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.002\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-12-06T23:39:49.756+0530","caller":"storage/azure.go:122","msg":"File: mask-f2278274-8db5-4cbf-98e1-ed0402cbfa8d.yaml upload completed in 2.692951s"}
+{"level":"debug","time":"2026-12-06T23:39:49.758+0530","caller":"httpclient/client.go:45","msg":"[DEBUG] POST https://api-hyperexecute.lambdatest.com/dispatcher/api/dispatcher"}
+{"level":"info","time":"2026-12-06T23:39:51.401+0530","caller":"dispatchermanager/setup.go:94","msg":"Dispatch attempt to https://api-hyperexecute.lambdatest.com/dispatcher returned status 200"}
+{"level":"info","time":"2026-12-06T23:39:51.402+0530","caller":"jobmanager/sse_setup.go:86","msg":"\nJob f2278274-8db5-4cbf-98e1-ed0402cbfa8d has INITIATED"}
+{"level":"info","time":"2026-12-06T23:39:51.403+0530","caller":"jobmanager/manager.go:136","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f2278274-8db5-4cbf-98e1-ed0402cbfa8d\n"}
+{"level":"debug","time":"2026-12-06T23:39:52.524+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPW-1380051-1796580590947620303WUX"}
+{"level":"debug","time":"2026-12-06T23:39:52.525+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPW-1380051-1796580590947620303WUX"}
+{"level":"info","time":"2026-12-06T23:40:04.251+0530","caller":"terminal/terminal.go:187","msg":"x [1]  pre (10s)\n"}
+{"level":"debug","time":"2026-12-06T23:40:08.280+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-12-06T23:40:08.280+0530","caller":"core/lifecycle.go:671","msg":"taskId:HYPW-1380051-1796580590947620303WUX has failed with remark: step 2 - exit status 1\n"}
+{"level":"info","time":"2026-12-06T23:40:10.800+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n FAILED \n"}
+{"level":"info","time":"2026-12-06T23:40:10.800+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  0s"}
+{"level":"info","time":"2026-12-06T23:40:10.801+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    11s"}
+{"level":"info","time":"2026-12-06T23:40:10.801+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          1"}
+{"level":"info","time":"2026-12-06T23:40:10.802+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             11s"}
+{"level":"info","time":"2026-12-06T23:40:10.802+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         1"}
+{"level":"info","time":"2026-12-06T23:40:10.802+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.802+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.803+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.805+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          100.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.807+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.813+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.814+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.814+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-12-06T23:40:10.814+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         1"}
+{"level":"info","time":"2026-12-06T23:40:10.814+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-12-06T23:40:10.865+0530","caller":"core/lifecycle.go:735","msg":"Context canceled"}
+{"level":"info","time":"2026-12-06T23:40:10.865+0530","caller":"core/lifecycle.go:738","msg":"Stopping pipeline gracefully"}
+{"level":"info","time":"2026-12-06T23:40:10.865+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-12-06T23:40:10.867+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"error","time":"2026-12-06T23:40:10.867+0530","caller":"core/lifecycle.go:741","msg":"2026-12-06T23:39:00+05:30    error    Exiting with error: Failed tasks found."}
+{"level":"info","time":"2026-12-06T23:40:10.868+0530","caller":"jobmanager/manager.go:136","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f2278274-8db5-4cbf-98e1-ed0402cbfa8d\n"}
+{"level":"debug","time":"2026-12-06T23:40:10.868+0530","caller":"core/lifecycle.go:82","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-12-06T23:40:10.868+0530","caller":"core/lifecycle.go:83","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-12-06T23:40:10.868+0530","caller":"core/lifecycle.go:86","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-12-06T23:40:10.868+0530","caller":"cmd/bin.go:348","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-12-06T23:40:10.868+0530","caller":"cmd/bin.go:387","msg":"Exiting application due to error Failed tasks found."}
+{"level":"debug","time":"2026-12-07T12:28:38.213+0530","caller":"cmd/bin.go:138","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-12-07T12:28:38.258+0530","caller":"cmd/bin.go:139","msg":"Current binary version: 0.2.373, Environment: prod"}
+{"level":"error","time":"2026-12-07T12:28:39.471+0530","caller":"cmd/bin.go:145","msg":"2026-12-07T12:28:36+05:30    error    \u001b[91mERR::UP::VER\u001b[0m     Unable to fetch latest version from upstream  \u001b[91mERR::HTTP::RESP\u001b[0m     non-20x status code 401    Invalid user/key credentials"}

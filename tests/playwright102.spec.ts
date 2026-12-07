@@ -1,4 +1,5 @@
-import { test, expect } from '@playwright/test';
+import { expect } from '@playwright/test';
+import { test } from './testmu-setup';
 
 const BASE_URL =
   process.env.BASE_URL ||

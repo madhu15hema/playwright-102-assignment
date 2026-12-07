@@ -1,0 +1,33 @@
+version: "0.1"
+
+runson: win
+
+autosplit: true
+concurrency: 2
+
+env:
+  PLAYWRIGHT_HTML_OPEN: "never"
+  TESTMU_GRID: "true"
+
+  LT_USERNAME: ${{.secrets.LT_USERNAME}}
+  LT_ACCESS_KEY: ${{.secrets.LT_ACCESS_KEY}}
+
+pre:
+  - npm ci
+  - npx playwright install chromium
+
+testDiscovery:
+  type: raw
+  mode: remote
+  command: echo playwright102.spec.ts
+
+testRunnerCommand: npx playwright test --config=playwright.config.ts $test
+
+uploadArtifacts:
+  - name: playwright-report
+    path:
+      - playwright-report/**
+
+  - name: playwright-test-results
+    path:
+      - test-results/**

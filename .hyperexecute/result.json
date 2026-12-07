@@ -1,0 +1,57 @@
+{
+    "id": "f2278274-8db5-4cbf-98e1-ed0402cbfa8d",
+    "remark": "step 2 - exit status 1",
+    "created_at": "2026-12-06T18:09:11Z",
+    "update_at": "2026-12-06T18:10:03Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "2026-12-06T18:09:52Z",
+    "end_time": "2026-12-06T18:10:03Z",
+    "summary": {
+        "total_time": 11000000000,
+        "execution_time": 11000000000,
+        "total_tasks": 1,
+        "build_time_consumed": 11000000000,
+        "jobTestExecutionTime": "0s",
+        "failed_tasks": 1,
+        "total_stage_info": {
+            "prerun": {
+                "StageFailedPercent": 100,
+                "StagePassPercent": 0,
+                "TotalStage": 1
+            }
+        },
+        "status": "failed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f2278274-8db5-4cbf-98e1-ed0402cbfa8d"
+    },
+    "tasks": [
+        {
+            "id": "HYPW-1380051-1796580590947620303WUX",
+            "os": "win",
+            "status": "failed",
+            "remark": "step 2 - exit status 1",
+            "debug": false,
+            "created_at": "2026-12-06T18:09:51Z",
+            "update_at": "2026-12-06T18:10:03Z",
+            "start_time": "2026-12-06T18:09:52Z",
+            "end_time": "2026-12-06T18:10:03Z",
+            "group_number": 1,
+            "stages": [
+                {
+                    "id": "d0963a37-9a1a-4f2c-aaff-af51f8379d44",
+                    "type": "prerun",
+                    "status": "failed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-12-06T18:09:53Z",
+                    "started_at": "2026-12-06T18:09:53Z",
+                    "updated_at": "2026-12-06T18:10:02Z",
+                    "order": 1,
+                    "task_number": 1
+                }
+            ]
+        }
+    ],
+    "test_ids": null
+}
